@@ -1,0 +1,12 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/generated/prisma
+# .gitignore
+# Tambahin juga folder node_modules dan file database sqlite kalau mau
+node_modules/
+prisma/dev.db 
+prisma/dev.db-journal 
+# File sementara SQLite
+# (Tergantung mau backup file db SQLite ke Git atau enggak. Biasanya enggak.)
